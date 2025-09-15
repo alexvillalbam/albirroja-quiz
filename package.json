@@ -1,5 +1,5 @@
 {
-  "homepage": "https://<your-github-username>.github.io/<your-repo-name>",
+  "homepage": "https://alexvillalbam.github.io/albirroja-quiz",
   "name": "albirroja-quiz",
   "private": true,
   "version": "0.0.0",
@@ -8,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "vite build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.1.1",
